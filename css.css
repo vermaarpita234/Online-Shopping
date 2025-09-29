@@ -1,0 +1,90 @@
+.a1{
+	margin-left: 2px;
+	margin-right: 2px;
+}
+#a{
+	height: 80px;
+	border:1px solid;
+}
+#b{
+	height: 400px;
+	border:1px solid;
+	background:url(picture/1.jpg);
+	background-size: 100% 100%;
+}
+#c{
+	height: 30px;
+	border:1px solid;
+}
+#d{
+	height: 400px;
+	border:1px solid;
+}
+#img1{
+	height: 400px;
+	background:url(d1.jpg);
+	background-size: 100% 100%;
+}
+#e{
+	height: 90px;
+	border:1px solid;
+}
+#f{
+	height: 400px;
+	border:1px solid;
+}
+#g{
+	height: 90px;
+	border:1px solid;
+}
+#h{
+	height: 400px;
+	border:1px solid;
+}
+#i{
+	height: 90px;
+	border:1px solid;
+}
+#j{
+	height: 400px;
+	border:1px solid;
+}
+#k{
+	height: 90px;
+	border:1px solid;
+}
+#l{
+	height: 400px;
+	border:1px solid;
+}
+#n{
+	height: 600px;
+	border:1px ;
+}
+
+//*
+		{
+			margin: 0px;
+			padding: 0px;
+		}
+		ul
+		{
+			list-style-type: none;
+			margin-left: 300px;
+		}
+		ul li{
+			height: 50px;
+			width: 120px; 
+			float: left;
+			text-align: center;
+			background: white; 
+			
+		}
+		ul li a{
+			text-decoration: none;
+			font-size:18px;
+			//color: red;
+			line-height: 50px;
+			font-weight: bold; 
+		}
+	
